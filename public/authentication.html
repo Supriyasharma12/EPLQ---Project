@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>EPLQ Authentication</title>
+  <link rel="stylesheet" href="style-non-index.css">
+</head>
+<body>
+  <div class="container">
+    <h1>EPLQ – Privacy Preserving LBS</h1>
+
+    <form id="authForm">
+      <input type="email" id="email" placeholder="Email" required>
+      <input type="password" id="password" placeholder="Password" required>
+      
+      <select id="role">
+        <option value="user">User</option>
+        <option value="admin">Admin</option>
+      </select>
+      
+      <button type="submit">Login / Register</button>
+    </form>
+
+    <p id="message"></p>
+  </div>
+  <script type="module" src="script.js"></script>
+</body>
+</html>

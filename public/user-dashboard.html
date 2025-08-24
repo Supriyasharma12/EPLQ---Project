@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>User Dashboard – EPLQ</title>
+  <link rel="stylesheet" href="style-non-index.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Find Nearby POIs</h1>
+    <p>Your location: <span id="userLocation">Detecting...</span></p>
+
+    <label for="radius">Search Radius (km):</label>
+    <input type="number" id="radius" min="1" value="2">
+    <button id="searchBtn">Search</button>
+
+    <h2>Nearby POIs</h2>
+    <ul id="results"></ul>
+
+    <button onclick="logout()">Logout</button>
+  </div>
+  <script type="module" src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard – EPLQ</title>
+  <link rel="stylesheet" href="style-non-index.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Admin Dashboard</h1>
+    <form id="poiForm">
+      <input type="text" id="poiName" placeholder="POI Name" required>
+      <input type="number" id="latitude" placeholder="Latitude" step="any" required>
+      <input type="number" id="longitude" placeholder="Longitude" step="any" required>
+      <button type="submit">Add POI</button>
+    </form>
+
+    <h2>Existing POIs</h2>
+    <ul id="poiList"></ul>
+
+    <button onclick="logout()">Logout</button>
+  </div>
+  <script type="module" src="script.js"></script>
+</body>
+</html>
